@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mountain Parallax</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Gruppo&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+<audio id="ambient" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_5b2b7d8a6b.mp3" type="audio/mpeg">
+</audio>
+
+<button id="soundToggle">Sound</button>
+
+<section class="scene">
+  <h1>Mountain Parallax</h1>
+
+ 
+  <div class="layer sky"></div>
+  <div class="layer stars"></div>
+  <div class="layer clouds far"></div>
+  <div class="layer clouds near"></div>
+  <div class="layer mist"></div>
+
+ 
+  <div class="layer mountains-back"></div>
+  <div class="layer mountains-mid"></div>
+  <div class="layer mountains-front"></div>
+
+  
+  <div class="layer fog-ground"></div>
+
+
+  <img class="stone s1" src="https://i.imgur.com/yIbmDYw.png">
+  <img class="stone s2" src="https://i.imgur.com/MZutMpv.png">
+  <img class="stone s3" src="https://i.imgur.com/AZumOFI.png">
+  <img class="stone s4" src="https://i.imgur.com/yIbmDYw.png">
+
+ 
+  <div class="bird b1"></div>
+  <div class="bird b2"></div>
+
+ 
+  <div class="leaf l1"></div>
+  <div class="leaf l2"></div>
+  <div class="leaf l3"></div>
+
+
+  <div class="sun-glow"></div>
+  <div class="dust"></div>
+</section>
+
+<section class="content">
+  <p>
+    Inspired by immersive design and cinematic depth, this parallax experience
+    uses multiple visual layers that move at different speeds.
+  </p>
+
+  <p>
+    Each layer represents a different depth level, creating a sense of scale,
+    atmosphere, and motion similar to cinematic storytelling.
+  </p>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="task2.js"></script>
+</body>
+</html>
